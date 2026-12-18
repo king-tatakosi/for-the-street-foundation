@@ -42,8 +42,8 @@ export const donationLines = []
 const activityInfo = [
   {
     id: 'program-1',
-    title: 'Where It All Began',
-    date: '',
+    title: 'Feed the Street',
+    date: '2024-10-20',
     location: 'Takoradi',
     description:
       "This was For The Street Foundation's first ever donation, and it took place in Takoradi. It was the moment our belief that everyone deserves a better chance moved from an idea into action, and the start of the journey we continue today.",
@@ -51,7 +51,7 @@ const activityInfo = [
   {
     id: 'program-2',
     title: 'Two Teams, One Mission',
-    date: '',
+    date: '2025-09-19',
     location: 'Accra',
     description:
       "This was our third donation in Accra, and the first time the Accra and Takoradi teams came together to give as one. Side by side, young people from two cities shared a single mission: bringing hope to those who need it most.",
@@ -59,10 +59,25 @@ const activityInfo = [
   {
     id: 'program-3',
     title: 'Giving Hope on the Streets',
-    date: '',
+    date: '2026-06-06',
     location: 'Accra',
     description:
       "This donation took place in Accra. Our volunteers, in their For The Street Foundation shirts, took to the streets to hand over gifts in person, stopping to talk, share a smile and remind each person that they are seen and valued. For us, giving is about the connection as much as what is in the bag.",
+  },
+  {
+    id: 'program-4',
+    title: 'Care, Clothes and School Items',
+    date: '2026-09-12',
+    location: 'Takoradi',
+    description:
+      'This was our third donation program in Takoradi. The team donated clothes, provided free medical screening, and distributed school items to support the community.',
+  },
+  {
+    id: 'program-5',
+    title: 'Another Day of Giving',
+    date: '',
+    location: '',
+    description: '',
   },
 ]
 
@@ -70,7 +85,7 @@ const activityInfo = [
 // Photos are picked up AUTOMATICALLY from src/assets/leaders/
 // Name the file exactly like the id, e.g. accra-president.jpg
 export const leaders = [
-  { id: 'President-Takoradi', branch: 'Takoradi', role: 'President', name: 'Samuel Kojo Afoah Jnr' },
+  { id: 'President-Takoradi', branch: 'Takoradi', chip: 'Overseer', role: 'Vision Leader', name: 'Samuel Kojo Afoah Jnr' },
   { id: 'Vice-Takoradi', branch: 'Takoradi', role: 'Vice President', name: 'Othnevia Serwaa Asomaning' },
   { id: 'President-Accra', branch: 'Accra', role: 'President', name: 'Kelvin Sedem Fugar' },
   { id: 'Vice-Accra', branch: 'Accra', role: 'Vice President', name: 'Oswald Agyekum Gyamfi' },
