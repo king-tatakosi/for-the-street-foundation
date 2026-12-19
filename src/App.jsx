@@ -209,7 +209,7 @@ function Leadership() {
                     <UserRound size={56} aria-hidden="true" />
                   )}
                 </div>
-                <span className="branch-chip">{l.branch}</span>
+                <span className="branch-chip">{l.chip || l.branch}</span>
                 <h3>{l.role}</h3>
                 <p>{l.name || 'Name to be announced'}</p>
               </li>
