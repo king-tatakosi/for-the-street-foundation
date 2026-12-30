@@ -50,14 +50,22 @@ const activityInfo = [
   },
   {
     id: 'program-2',
-    title: 'Two Teams, One Mission',
-    date: '2025-09-19',
+    title: 'Our First Donation in Accra',
+    date: '',
     location: 'Accra',
     description:
-      "This was our third donation in Accra, and the first time the Accra and Takoradi teams came together to give as one. Side by side, young people from two cities shared a single mission: bringing hope to those who need it most.",
+      "Our first donation in Accra marked an important step in extending For The Street Foundation's outreach beyond Takoradi. Volunteers came together to share support with people in the community and build connections through an act of care. The experience began a new chapter for the foundation in Accra and strengthened our commitment to showing up for people who need support.",
   },
   {
     id: 'program-3',
+    title: 'Second Donation in Takoradi',
+    date: '2025-09-19',
+    location: 'Takoradi',
+    description:
+      'This was our second donation in Takoradi.',
+  },
+  {
+    id: 'program-4',
     title: 'Giving Hope on the Streets',
     date: '2026-06-06',
     location: 'Accra',
@@ -65,19 +73,12 @@ const activityInfo = [
       "This donation took place in Accra. Our volunteers, in their For The Street Foundation shirts, took to the streets to hand over gifts in person, stopping to talk, share a smile and remind each person that they are seen and valued. For us, giving is about the connection as much as what is in the bag.",
   },
   {
-    id: 'program-4',
+    id: 'program-5',
     title: 'Care, Clothes and School Items',
     date: '2026-09-12',
     location: 'Takoradi',
     description:
       'This was our third donation program in Takoradi. The team donated clothes, provided free medical screening, and distributed school items to support the community.',
-  },
-  {
-    id: 'program-5',
-    title: 'Another Day of Giving',
-    date: '',
-    location: '',
-    description: '',
   },
 ]
 
